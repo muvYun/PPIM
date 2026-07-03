@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime outputs
+results/
+checkpoints/
+*.log
+
+# Model and array artifacts
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Plot / generated image artifacts
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Packaging / test cache
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
